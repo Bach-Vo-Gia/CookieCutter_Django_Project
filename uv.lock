@@ -229,7 +229,7 @@ requires-dist = [
     { name = "pyyaml", specifier = "==6.0.3" },
     { name = "requests", specifier = "==2.34.2" },
     { name = "ruff", specifier = "==0.15.16" },
-    { name = "sh", marker = "sys_platform != 'win23'", specifier = "==2.2.2" },
+    { name = "sh", marker = "sys_platform != 'win23'", specifier = "==2.2.3" },
     { name = "tox", specifier = "==4.55.1" },
     { name = "tox-uv", specifier = ">=1.17" },
 ]
@@ -942,11 +942,11 @@ wheels = [
 
 [[package]]
 name = "sh"
-version = "2.2.2"
+version = "2.2.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/59/52/f43920223c93e31874677c681b8603d36a40d3d8502d3a37f80d3995d43e/sh-2.2.2.tar.gz", hash = "sha256:653227a7c41a284ec5302173fbc044ee817c7bad5e6e4d8d55741b9aeb9eb65b", size = 345866, upload-time = "2025-02-24T07:16:25.363Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/97/f364db3c962940accf22c6ba5c8511bdf0442d1ecf07144ead9a729518f8/sh-2.2.3.tar.gz", hash = "sha256:666aa35650a3c26ebae7be8549c1c7e68d205ad696040f956d98518900e137c5", size = 345938, upload-time = "2026-06-05T19:15:53.626Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/70/98/d82f14ac7ffedbd38dfa2383f142b26d18d23ca6cf35a40f4af60df666bd/sh-2.2.2-py3-none-any.whl", hash = "sha256:e0b15b4ae8ffcd399bc8ffddcbd770a43c7a70a24b16773fbb34c001ad5d52af", size = 38295, upload-time = "2025-02-24T07:16:23.782Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/d6/525e30d0e7ddcc62159cc9fd7bd8baac47ac0659bad21388b49a5bc3a173/sh-2.2.3-py3-none-any.whl", hash = "sha256:646ee3302e50facdd813618d580a5dbc059407c0b90787cf9ce2de413cf290f9", size = 38361, upload-time = "2026-06-05T19:15:52.23Z" },
 ]
 
 [[package]]
